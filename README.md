@@ -14,10 +14,16 @@
 
 Для работы нужны **Autodesk Revit 2022**, Windows x64, .NET Framework 4.8 и Microsoft Visual C++ Redistributable v14 x64. Устанавливать Visual Studio не нужно.
 
-1. [Скачайте готовый ZIP](https://github.com/vasyusha/VPlug-Revit/releases/latest/download/VPlug-Revit2022-x64.zip), закройте Revit и распакуйте архив.
-2. Нажмите **Win + R**, введите `%APPDATA%\Autodesk\Revit\Addins\2022` и нажмите **Enter**. Если папки нет, создайте её.
-3. Из папки `Addins\2022` внутри архива скопируйте в открытую папку три файла вместе — `VPlug.Revit2022.addin`, `VPlug.Revit2022.dll` и `VPlug.UI.dll`.
-4. Откройте проект в Revit и перейдите на вкладку **VPlug**. Для первой проверки выберите файл `Config\walls.json` из распакованного архива.
+> [!IMPORTANT]
+> **Перед распаковкой обязательно проверьте блокировку ZIP.** Windows может передать её файлам плагина, и Revit выдаст ошибку `0x80131515`.
+
+1. [Скачайте готовый ZIP](https://github.com/vasyusha/VPlug-Revit/releases/latest/download/VPlug-Revit2022-x64.zip) и закройте Revit.
+2. Сверьте SHA-256 архива со значением на [странице релиза](https://github.com/vasyusha/VPlug-Revit/releases/latest). Если они различаются, остановите установку.
+3. Щёлкните правой кнопкой мыши по ZIP → **Свойства → Общие**. Отметьте **Разблокировать**, нажмите **Применить → ОК**. Если такого пункта нет, переходите к следующему шагу.
+4. Распакуйте ZIP в новую папку. Если вы уже извлекли файлы до разблокировки, распакуйте их заново.
+5. Нажмите **Win + R**, введите `%APPDATA%\Autodesk\Revit\Addins\2022` и нажмите **Enter**. Если папки нет, создайте её.
+6. Из папки `Addins\2022` внутри архива скопируйте в открытую папку три файла вместе — `VPlug.Revit2022.addin`, `VPlug.Revit2022.dll` и `VPlug.UI.dll`.
+7. Откройте проект в Revit и перейдите на вкладку **VPlug**. Для первой проверки выберите файл `Config\walls.json` из распакованного архива.
 
 Подробная инструкция находится в файле `Установка.txt` внутри ZIP. На [странице последнего релиза](https://github.com/vasyusha/VPlug-Revit/releases/latest) доступна контрольная сумма SHA-256.
 
@@ -141,7 +147,7 @@
 msbuild VPlug.slnx /m /p:Configuration=Release /p:Platform=x64
 ```
 
-4. Возьмите обе DLL из `x64/Release` и [манифест](Adapters/VPlug.Revit2022/VPlug.Revit2022.addin) из проекта адаптера. Выполните шаги 2–4 раздела [Установка](#установка).
+4. Возьмите обе DLL из `x64/Release` и [манифест](Adapters/VPlug.Revit2022/VPlug.Revit2022.addin) из проекта адаптера. Выполните шаги 5–7 раздела [Установка](#установка).
 
 ### Проверка конфигурации без Revit
 
