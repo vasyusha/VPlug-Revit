@@ -9,6 +9,8 @@
 # Только утверждённые изображения страницы проекта. Оригиналы снимков остаются локально.
 !/README.md
 !/docs/images/branding/banner.png
+!/docs/images/branding/download.svg
+!/shared_parameters/VPlug.txt
 !/docs/images/github/01-ribbon.png
 !/docs/images/github/02-main-window.png
 !/docs/images/github/03-linked-model.png
