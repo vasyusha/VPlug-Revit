@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>VPlug</Name>
+    <Assembly>VPlug.Revit2022.dll</Assembly>
+    <AddInId>25666F0D-8E5C-4F47-AC16-FB82D9AF011A</AddInId>
+    <FullClassName>VPlug.Revit2022.Application</FullClassName>
+    <VendorId>VPLG</VendorId>
+  </AddIn>
+</RevitAddIns>

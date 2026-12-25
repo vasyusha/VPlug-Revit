@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <!-- Visual Studio передаёт проверку актуальности MSBuild даже при изменении одного CSS. -->
+    <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
+    <_EmbedScript>$(MSBuildThisFileDirectory)embed_resources.ps1</_EmbedScript>
+    <_EmbedRules>$(MSBuildThisFileFullPath)</_EmbedRules>
+    <_EmbedDir>$(MSBuildProjectDirectory)\generated</_EmbedDir>
+    <!-- Все конфигурации используют один набор заголовков и общую отметку сборки. -->
+    <_EmbedList>$(_EmbedDir)\.resources.inputs</_EmbedList>
+    <_EmbedStamp>$(_EmbedDir)\.resources.stamp</_EmbedStamp>
+  </PropertyGroup>
+
+  <!-- Маски охватывают новые файлы, даже если их ещё нет в обозревателе решения. -->
+  <ItemGroup>
+    <_EmbedSource Include="resources\**\*.css;resources\**\*.js;resources\**\*.html" />
+  </ItemGroup>
+
+  <Target Name="PrepareEmbeddedResources">
+    <Error Condition="!Exists('$(MSBuildProjectDirectory)\resources\css\base.css')"
+           Text="VPlug.Reporting: отсутствует обязательный файл resources\css\base.css" />
+    <MakeDir Directories="$(_EmbedDir)" />
+    <!-- Изменение состава файлов важно даже при удалении или переносе старого файла. -->
+    <WriteLinesToFile File="$(_EmbedList)" Lines="@(_EmbedSource)"
+                      Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <!-- Скрипт сохраняет в отметке имена заголовков. Восстанавливаем удалённые файлы. -->
+    <ReadLinesFromFile File="$(_EmbedStamp)" Condition="Exists('$(_EmbedStamp)')">
+      <Output TaskParameter="Lines" ItemName="_EmbedHeader" />
+    </ReadLinesFromFile>
+    <ItemGroup>
+      <_MissingHeader Include="@(_EmbedHeader)" Condition="!Exists('$(_EmbedDir)\%(_EmbedHeader.Identity)')" />
+    </ItemGroup>
+    <Delete Files="$(_EmbedStamp)" Condition="'@(_MissingHeader)' != ''" />
+  </Target>
+
+  <!-- Если все входы старше отметки успешной генерации, MSBuild пропускает Exec.
+       Сами .hpp могут быть старше входов, когда содержимое ресурса не изменилось. -->
+  <Target Name="EmbedResources" BeforeTargets="ClCompile"
+          DependsOnTargets="PrepareEmbeddedResources"
+          Inputs="@(_EmbedSource);$(_EmbedList);$(_EmbedScript);$(_EmbedRules)"
+          Outputs="$(_EmbedStamp)">
+    <Message Importance="high" Text="VPlug.Reporting: embedding resources" />
+    <Exec Command="powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File &quot;$(_EmbedScript)&quot; -StampPath &quot;$(_EmbedStamp)&quot;" />
+  </Target>
+</Project>

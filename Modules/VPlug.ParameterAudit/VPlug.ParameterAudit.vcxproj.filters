@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="include">
+      <UniqueIdentifier>{737c1f6a-00b2-4a2e-b494-1eacb4d15118}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{fae348a7-19cc-4661-85bc-a2723ac4693b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\config">
+      <UniqueIdentifier>{a284c9f3-1466-4d37-a762-b5cb25844af4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\config\json">
+      <UniqueIdentifier>{55ed1ed4-b754-401b-9a1a-8ee9e351c475}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\config">
+      <UniqueIdentifier>{782b6ed6-2999-42d0-8802-766e4d04fbac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\config\json">
+      <UniqueIdentifier>{5e2161ce-058e-49f3-8ade-ee5b405182fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\rules">
+      <UniqueIdentifier>{913e6589-ff67-4170-a8af-67fbd7387653}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\rules">
+      <UniqueIdentifier>{b0e398df-c518-47d2-8393-cd162c81af38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\result">
+      <UniqueIdentifier>{330c4fa5-38f4-4f45-ae52-6999c195a7f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\interfaces">
+      <UniqueIdentifier>{a88d6cde-01f2-453a-8b42-efcb751a3222}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\audit">
+      <UniqueIdentifier>{21235a96-71c7-4eb0-8642-50293918de1d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\audit">
+      <UniqueIdentifier>{7aca5555-3fb8-4fb7-97e4-db985b4df022}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\report">
+      <UniqueIdentifier>{4395bb8c-8601-43db-81a1-a5ab6a9cc73a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\report\html">
+      <UniqueIdentifier>{7d6d01f6-b7d0-402e-8497-1cc2e9297569}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\report">
+      <UniqueIdentifier>{dfbba073-9b30-4971-9190-a4b1b6efe270}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\report\html">
+      <UniqueIdentifier>{64fa62ca-0691-4f5c-b6c2-9b991c0b26d7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\config\json\load_audit_config_json.hpp">
+      <Filter>include\config\json</Filter>
+    </ClInclude>
+    <ClInclude Include="include\config\audit_config.hpp">
+      <Filter>include\config</Filter>
+    </ClInclude>
+    <ClInclude Include="include\rules\matches_operation.hpp">
+      <Filter>include\rules</Filter>
+    </ClInclude>
+    <ClInclude Include="include\result\statistics.hpp">
+      <Filter>include\result</Filter>
+    </ClInclude>
+    <ClInclude Include="include\result\audit_result.hpp">
+      <Filter>include\result</Filter>
+    </ClInclude>
+    <ClInclude Include="include\result\element_result.hpp">
+      <Filter>include\result</Filter>
+    </ClInclude>
+    <ClInclude Include="include\result\group_result.hpp">
+      <Filter>include\result</Filter>
+    </ClInclude>
+    <ClInclude Include="include\result\parameter_issue.hpp">
+      <Filter>include\result</Filter>
+    </ClInclude>
+    <ClInclude Include="include\rules\check_parameter.hpp">
+      <Filter>include\rules</Filter>
+    </ClInclude>
+    <ClInclude Include="include\interfaces\i_parameter_reader.hpp">
+      <Filter>include\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="include\rules\matches_filters.hpp">
+      <Filter>include\rules</Filter>
+    </ClInclude>
+    <ClInclude Include="include\audit\audit_element.hpp">
+      <Filter>include\audit</Filter>
+    </ClInclude>
+    <ClInclude Include="include\report\html\audit_html_report.hpp">
+      <Filter>include\report\html</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\config\json\load_audit_config_json.cpp">
+      <Filter>src\config\json</Filter>
+    </ClCompile>
+    <ClCompile Include="src\rules\matches_operation.cpp">
+      <Filter>src\rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\rules\matches_filters.cpp">
+      <Filter>src\rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\audit\audit_element.cpp">
+      <Filter>src\audit</Filter>
+    </ClCompile>
+    <ClCompile Include="src\rules\check_parameter.cpp">
+      <Filter>src\rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\report\html\audit_html_report.cpp">
+      <Filter>src\report\html</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

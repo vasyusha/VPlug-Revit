@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="include">
+      <UniqueIdentifier>{c861671c-3e80-4873-be4a-91b25ecc3759}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{e87f45e4-1da9-48fe-852e-f0c3e9c17180}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\reporting">
+      <UniqueIdentifier>{6939813b-3e2d-4db5-b9b1-0d7c03bbf263}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\reporting\html">
+      <UniqueIdentifier>{9825b2c1-9717-4428-ac24-aa6814e73e4c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\html">
+      <UniqueIdentifier>{82a040c1-6728-4f3f-9887-f6cd7b87cdfa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="resources">
+      <UniqueIdentifier>{bda66b78-f3c4-4740-a73a-0f13f0af828b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="resources\js">
+      <UniqueIdentifier>{72731656-8c0c-403c-ae82-904e1266f29b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="resources\css">
+      <UniqueIdentifier>{f2a88638-c097-4f5f-86c5-26fb83ff49b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tools">
+      <UniqueIdentifier>{13f9f9de-2241-48b7-a7f4-b334876ffbda}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="generated">
+      <UniqueIdentifier>{c7757549-8c20-4ff8-a785-27daf3f2e37b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\reporting\html\html_escape.hpp">
+      <Filter>include\reporting\html</Filter>
+    </ClInclude>
+    <ClInclude Include="include\reporting\html\html_writer.hpp">
+      <Filter>include\reporting\html</Filter>
+    </ClInclude>
+    <ClInclude Include="include\reporting\html\html_document.hpp">
+      <Filter>include\reporting\html</Filter>
+    </ClInclude>
+    <ClInclude Include="generated\base_css.hpp">
+      <Filter>generated</Filter>
+    </ClInclude>
+    <ClInclude Include="generated\table_filter_js.hpp">
+      <Filter>generated</Filter>
+    </ClInclude>
+    <ClInclude Include="include\reporting\html\html_components.hpp">
+      <Filter>include\reporting\html</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\html\html_escape.cpp">
+      <Filter>src\html</Filter>
+    </ClCompile>
+    <ClCompile Include="src\html\html_writer.cpp">
+      <Filter>src\html</Filter>
+    </ClCompile>
+    <ClCompile Include="src\html\html_document.cpp">
+      <Filter>src\html</Filter>
+    </ClCompile>
+    <ClCompile Include="src\html\html_components.cpp">
+      <Filter>src\html</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="resources\css\base.css">
+      <Filter>resources\css</Filter>
+    </None>
+    <None Include="resources\js\table_filter.js">
+      <Filter>resources\js</Filter>
+    </None>
+    <None Include="tools\embed_resources.ps1">
+      <Filter>tools</Filter>
+    </None>
+    <None Include="tools\embed_resources.targets">
+      <Filter>tools</Filter>
+    </None>
+  </ItemGroup>
+</Project>

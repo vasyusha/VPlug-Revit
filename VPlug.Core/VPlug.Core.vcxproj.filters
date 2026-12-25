@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="include">
+      <UniqueIdentifier>{f54148c4-9a18-4f14-a394-50353eb23c9b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\model">
+      <UniqueIdentifier>{1a038762-1749-4a06-af1c-153b8d1ee6af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\model\property">
+      <UniqueIdentifier>{f7cbcad4-1f1a-498c-a650-a72de074ec76}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\common">
+      <UniqueIdentifier>{39e745d6-4370-41bb-9a49-f7756b2cf746}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\common\logging">
+      <UniqueIdentifier>{c8135876-2feb-4c92-8cc6-dbba3302532e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\common\diagnostics">
+      <UniqueIdentifier>{33c6043c-89b0-4afe-b8af-bb4b9e80fcb8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\model\property\guid.hpp">
+      <Filter>include\model\property</Filter>
+    </ClInclude>
+    <ClInclude Include="include\model\property\uniqueid.hpp">
+      <Filter>include\model\property</Filter>
+    </ClInclude>
+    <ClInclude Include="include\model\property\elementid.hpp">
+      <Filter>include\model\property</Filter>
+    </ClInclude>
+    <ClInclude Include="include\model\property\name.hpp">
+      <Filter>include\model\property</Filter>
+    </ClInclude>
+    <ClInclude Include="include\model\element.hpp">
+      <Filter>include\model</Filter>
+    </ClInclude>
+    <ClInclude Include="include\model\parameter.hpp">
+      <Filter>include\model</Filter>
+    </ClInclude>
+    <ClInclude Include="include\model\property\parametervalue.hpp">
+      <Filter>include\model\property</Filter>
+    </ClInclude>
+    <ClInclude Include="include\model\elementinstance.hpp">
+      <Filter>include\model</Filter>
+    </ClInclude>
+    <ClInclude Include="include\model\elementtype.hpp">
+      <Filter>include\model</Filter>
+    </ClInclude>
+    <ClInclude Include="include\model\category.hpp">
+      <Filter>include\model</Filter>
+    </ClInclude>
+    <ClInclude Include="include\model\property\message.hpp">
+      <Filter>include\model\property</Filter>
+    </ClInclude>
+    <ClInclude Include="include\common\logging\i_logger.hpp">
+      <Filter>include\common\logging</Filter>
+    </ClInclude>
+    <ClInclude Include="include\common\logging\log_level.hpp">
+      <Filter>include\common\logging</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
