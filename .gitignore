@@ -63,7 +63,10 @@
 !/third_party/nlohmann/json.hpp
 !/third_party/nlohmann/LICENSE.MIT
 
-# Только проверенная рабочая конфигурация. Памятка и тестовые файлы остаются локально.
+# Публикуемые конфигурации и памятка. Тестовые файлы остаются локально.
+!/json_config/parameter_audit_МКЭ-ОД_26-98_АР_v1.json
+!/json_config/parameter_audit_МКЭ-ОД_26-98_КР_v1.json
+!/json_config/Памятка_по_проверке_параметров.md
 !/json_config/parameter_audit_МКЭ-ОД25-64_КР_v2.json
 
 # Локальные настройки Visual Studio
